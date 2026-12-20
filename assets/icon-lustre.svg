@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 100 100">
+  <!-- Generator: Adobe Illustrator 29.8.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 2)  -->
+  <defs>
+    <style>
+      .st0, .st1 {
+        fill: none;
+      }
+
+      .st2 {
+        fill: url(#linear-gradient2);
+      }
+
+      .st3 {
+        fill: url(#linear-gradient1);
+      }
+
+      .st4 {
+        fill: url(#linear-gradient4);
+      }
+
+      .st5 {
+        fill: url(#radial-gradient);
+        opacity: .25;
+      }
+
+      .st5, .st6, .st7 {
+        isolation: isolate;
+      }
+
+      .st1 {
+        stroke: #a2a2a2;
+        stroke-miterlimit: 10;
+        stroke-width: .42px;
+      }
+
+      .st8 {
+        fill: url(#linear-gradient);
+      }
+
+      .st9 {
+        fill: url(#radial-gradient1);
+      }
+
+      .st9, .st10 {
+        mix-blend-mode: multiply;
+        opacity: .39;
+      }
+
+      .st10 {
+        fill: url(#radial-gradient2);
+      }
+
+      .st11 {
+        fill: #fff;
+      }
+
+      .st12 {
+        fill: #fafafa;
+      }
+
+      .st7 {
+        fill: url(#linear-gradient3);
+      }
+
+      .st13 {
+        opacity: .37;
+      }
+
+      .st14 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="-7328.73" y1="15.99" x2="-7281.4" y2="15.99" gradientTransform="translate(-7228.81 100.55) rotate(-180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#009fdd"/>
+      <stop offset=".33" stop-color="#63c4ea" stop-opacity=".89"/>
+      <stop offset=".65" stop-color="#b7e4f5" stop-opacity=".79"/>
+      <stop offset=".88" stop-color="#ebf7fc" stop-opacity=".73"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".71"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient1" x1="-7272.68" y1="38.32" x2="-7220.15" y2="38.32" gradientTransform="translate(-7228.81 100.55) rotate(-180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#009fdd"/>
+      <stop offset=".33" stop-color="#63c4ea" stop-opacity=".89"/>
+      <stop offset=".65" stop-color="#b7e4f5" stop-opacity=".79"/>
+      <stop offset=".88" stop-color="#ebf7fc" stop-opacity=".73"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".71"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient2" x1="-7242.84" y1="40.09" x2="-7352.07" y2="13.4" gradientTransform="translate(-7228.81 100.55) rotate(-180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b4b4b4"/>
+      <stop offset=".05" stop-color="#bababa"/>
+      <stop offset=".3" stop-color="#d8d8d8"/>
+      <stop offset=".54" stop-color="#ededed"/>
+      <stop offset=".78" stop-color="#fafafa"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <radialGradient id="radial-gradient" cx="-6888.96" cy="45.07" fx="-6888.96" fy="45.07" r="40.56" gradientTransform="translate(-7639.6 100.55) rotate(-180) scale(1.12 1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b4b4b4"/>
+      <stop offset=".09" stop-color="#b6b6b6" stop-opacity=".96"/>
+      <stop offset=".21" stop-color="#bebebe" stop-opacity=".86"/>
+      <stop offset=".36" stop-color="#cbcbcb" stop-opacity=".69"/>
+      <stop offset=".52" stop-color="#dcdcdc" stop-opacity=".46"/>
+      <stop offset=".7" stop-color="#f3f3f3" stop-opacity=".16"/>
+      <stop offset=".78" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="linear-gradient3" x1="-7273" y1="55.59" x2="-7222.74" y2="82.92" gradientTransform="translate(-7228.81 100.55) rotate(-180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f0f2f6"/>
+      <stop offset=".03" stop-color="#eef2f6"/>
+      <stop offset=".04" stop-color="#e7f2f6"/>
+      <stop offset=".05" stop-color="#ddf3f8"/>
+      <stop offset=".08" stop-color="#eaf7fa"/>
+      <stop offset=".13" stop-color="#f6fbfd"/>
+      <stop offset=".2" stop-color="#fdfefe"/>
+      <stop offset=".4" stop-color="#fff"/>
+      <stop offset=".42" stop-color="#fcfdfd"/>
+      <stop offset=".43" stop-color="#f3f8f9"/>
+      <stop offset=".43" stop-color="#f2f8f9"/>
+      <stop offset=".43" stop-color="#f6fafb"/>
+      <stop offset=".44" stop-color="#fdfdfe"/>
+      <stop offset=".46" stop-color="#fff"/>
+      <stop offset=".56" stop-color="#fbfdfd"/>
+      <stop offset=".63" stop-color="#f5fafb"/>
+      <stop offset=".77" stop-color="#f5fafb"/>
+      <stop offset=".79" stop-color="#f5fafb"/>
+      <stop offset=".82" stop-color="#f3f9fa"/>
+      <stop offset=".84" stop-color="#ecf8fa"/>
+      <stop offset=".85" stop-color="#e0f6f9"/>
+      <stop offset=".85" stop-color="#cff4f9"/>
+      <stop offset=".86" stop-color="#cff4f9"/>
+      <stop offset=".86" stop-color="#def6f9"/>
+      <stop offset=".88" stop-color="#eaf8fa"/>
+      <stop offset=".9" stop-color="#f1f9fa"/>
+      <stop offset=".94" stop-color="#f3fafb"/>
+      <stop offset=".98" stop-color="#f8fcfc"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient4" x1="-7279.98" y1="136" x2="-7247.75" y2="70.98" gradientTransform="translate(-7228.81 100.55) rotate(-180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#009fdd"/>
+      <stop offset=".33" stop-color="#63c4ea" stop-opacity=".89"/>
+      <stop offset=".65" stop-color="#b7e4f5" stop-opacity=".79"/>
+      <stop offset=".88" stop-color="#ebf7fc" stop-opacity=".73"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".71"/>
+    </linearGradient>
+    <clipPath id="clippath">
+      <polygon class="st0" points="5.37 70 52.69 45.51 52.69 3.6 5.37 28.09 5.37 70"/>
+    </clipPath>
+    <radialGradient id="radial-gradient1" cx="19.4" cy="49.01" fx="19.4" fy="49.01" r="23.36" gradientTransform="translate(14.11 -2.93) scale(.4 1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#badeec"/>
+      <stop offset="1" stop-color="#fff"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient2" cx="35.22" cy="25.69" fx="35.22" fy="25.69" r="23.36" gradientTransform="translate(24.01 2.51) scale(.4 1)" xlink:href="#radial-gradient1"/>
+  </defs>
+  <g class="st6">
+    <g id="Layer_1">
+      <polygon class="st11" points="5.53 70 52.85 45.51 52.85 3.6 5.53 28.09 5.53 70"/>
+      <polygon class="st8" points="52.59 99.26 99.92 74.77 99.92 69.87 52.59 94.36 52.59 99.26"/>
+      <polygon class="st3" points="5.53 28.16 5.53 70 52.59 94.35 52.59 99.26 5.53 74.9 .06 72.07 .06 25.21 5.53 28.16"/>
+      <polygon class="st12" points="52.62 94.37 100 69.85 52.91 45.48 5.53 70 52.62 94.37"/>
+      <polygon class="st2" points="52.63 92.83 97.03 69.85 52.9 47.02 8.5 70 52.63 92.83"/>
+      <polygon class="st5" points="52.9 47.02 52.9 92.69 52.63 92.83 8.5 70 52.9 47.02 52.9 47.02"/>
+      <polygon class="st7" points="5.53 70 52.85 45.51 52.85 3.6 5.53 28.09 5.53 70"/>
+      <polygon class="st4" points="5.47 28.2 52.85 3.68 47.38 .74 0 25.26 5.47 28.2"/>
+      <g class="st13">
+        <line class="st1" x1="15.55" y1="73.64" x2="58.77" y2="49.74"/>
+        <line class="st1" x1="23.14" y1="77.49" x2="66.38" y2="53.99"/>
+        <line class="st1" x1="30.74" y1="81.33" x2="73.88" y2="57.87"/>
+        <line class="st1" x1="38.33" y1="85.18" x2="81.68" y2="61.91"/>
+        <line class="st1" x1="45.93" y1="89.02" x2="89.2" y2="65.8"/>
+        <line class="st1" x1="17.08" y1="65.8" x2="61.29" y2="88.35"/>
+        <line class="st1" x1="25.09" y1="61.69" x2="69.3" y2="84.23"/>
+        <line class="st1" x1="33.09" y1="57.58" x2="77.31" y2="80.12"/>
+        <line class="st1" x1="41.1" y1="53.46" x2="85.32" y2="76.01"/>
+        <line class="st1" x1="49.11" y1="49.35" x2="93.32" y2="71.9"/>
+      </g>
+      <g class="st14">
+        <g>
+          <rect class="st9" x="20.39" y="13.27" width="3.03" height="65.64" transform="translate(23.33 -4.92) rotate(27.02)"/>
+          <rect class="st10" x="36.66" y="-4.62" width="3.03" height="65.64" transform="translate(16.98 -14.27) rotate(27.02)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

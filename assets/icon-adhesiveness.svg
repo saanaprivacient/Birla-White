@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100">
+  <!-- Generator: Adobe Illustrator 29.8.3, SVG Export Plug-In . SVG Version: 2.1.1 Build 3)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #fff;
+      }
+
+      .st1 {
+        fill: #bebfc0;
+      }
+
+      .st2 {
+        fill: #787a7a;
+      }
+
+      .st3 {
+        fill: none;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: .8px;
+      }
+
+      .st4 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="52.39" y1="0" x2="52.39" y2="197.41" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#009fdd"/>
+      <stop offset=".33" stop-color="#63c4ea" stop-opacity=".89"/>
+      <stop offset=".65" stop-color="#b7e4f5" stop-opacity=".79"/>
+      <stop offset=".88" stop-color="#ebf7fc" stop-opacity=".73"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".71"/>
+    </linearGradient>
+  </defs>
+  <rect class="st1" x="21.08" width="26.49" height="100"/>
+  <rect class="st4" x="47.5" width="9.78" height="100"/>
+  <rect class="st0" x="57.16" width="2.14" height="100"/>
+  <path class="st3" d="M43,34.16s19.22,12.03,35.14-4.6"/>
+  <polyline class="st3" points="78.92 31.58 78.29 29.04 75.65 29.66"/>
+  <polyline class="st3" points="76.98 52.28 78.78 50.38 76.84 48.49"/>
+  <g>
+    <path class="st3" d="M43,66.06s19.22-12.03,35.14,4.6"/>
+    <polyline class="st3" points="78.92 68.64 78.29 71.18 75.65 70.56"/>
+  </g>
+  <line class="st3" x1="43.56" y1="50.32" x2="78.25" y2="50.32"/>
+  <circle class="st2" cx="24.81" cy="8.08" r=".89"/>
+  <circle class="st2" cx="25.02" cy="21.53" r=".89"/>
+  <circle class="st2" cx="32.04" cy="34.64" r=".89"/>
+  <circle class="st2" cx="33.84" cy="67.33" r=".89"/>
+  <circle class="st2" cx="41.68" cy="48.88" r=".89"/>
+  <circle class="st2" cx="41.13" cy="41.87" r=".89"/>
+  <circle class="st2" cx="33.98" cy="8.37" r=".89"/>
+  <circle class="st2" cx="41.26" cy="9.97" r=".89"/>
+  <circle class="st2" cx="30.24" cy="2.75" r=".89"/>
+  <circle class="st2" cx="43.21" cy="4.28" r=".89"/>
+  <circle class="st2" cx="26.91" cy="14.96" r=".89"/>
+  <circle class="st2" cx="32.9" cy="23.25" r=".89"/>
+  <circle class="st2" cx="31.67" cy="60.35" r=".89"/>
+  <circle class="st2" cx="35.78" cy="49.5" r=".89"/>
+  <circle class="st2" cx="43.14" cy="70.8" r=".89"/>
+  <circle class="st2" cx="25.31" cy="74.68" r=".89"/>
+  <circle class="st2" cx="39.18" cy="21" r=".89"/>
+  <circle class="st2" cx="28.36" cy="47.83" r=".89"/>
+  <circle class="st2" cx="40.29" cy="34.73" r=".89"/>
+  <circle class="st2" cx="24.96" cy="63.86" r=".89"/>
+  <circle class="st2" cx="43.76" cy="96.6" r=".89"/>
+  <circle class="st2" cx="24.69" cy="54.97" r=".89"/>
+  <circle class="st2" cx="34.47" cy="96.39" r=".89"/>
+  <circle class="st2" cx="35.37" cy="89.39" r=".89"/>
+  <circle class="st2" cx="34.98" cy="75.17" r=".89"/>
+  <circle class="st2" cx="27.53" cy="29.81" r=".89"/>
+  <circle class="st2" cx="42.81" cy="78.72" r=".89"/>
+  <circle class="st2" cx="32.87" cy="41.39" r=".89"/>
+  <circle class="st2" cx="37.66" cy="57.27" r=".89"/>
+  <circle class="st2" cx="25.17" cy="95.35" r=".89"/>
+  <circle class="st2" cx="42.37" cy="86.89" r=".89"/>
+  <circle class="st2" cx="24.69" cy="37.37" r=".89"/>
+  <circle class="st2" cx="43.9" cy="59.91" r=".89"/>
+  <circle class="st2" cx="27.11" cy="85.71" r=".89"/>
+  <circle class="st2" cx="43.15" cy="15.03" r=".89"/>
+  <circle class="st2" cx="30.45" cy="79.58" r=".89"/>
+  <circle class="st2" cx="44.73" cy="23.15" r=".89"/>
+  <circle class="st2" cx="35.45" cy="14.89" r=".89"/>
+  <circle class="st2" cx="40" cy="65.65" r=".89"/>
+  <circle class="st2" cx="37.18" cy="29.25" r=".89"/>
+  <circle class="st2" cx="43.97" cy="29.25" r=".89"/>
+</svg>
